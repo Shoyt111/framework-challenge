@@ -12,6 +12,7 @@ body {
   font-family: system-ui, sans-serif;
 }
 
+/* Ai suggested this Separate the page header from the dashboard content with an accent border and spacing. */
 header.container {
   border-bottom: 3px solid var(--trail-rust);
   margin-bottom: 1.5rem;

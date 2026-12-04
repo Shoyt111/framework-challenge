@@ -26,12 +26,13 @@ main h2,
 
 .card {
   height: 100%;
-  border: 1px solid #e4dfd2;
+  border: 2px solid var(--trail-green);
   border-radius: 1rem;
   background: var(--trail-paper);
   box-shadow: 0 0.25rem 0.8rem rgb(37 44 39 / 7%);
 }
 
+/* Ai helped with Keep Bootstrap checklist items transparent and match their borders to the card palette. */
 .list-group-item {
   background: transparent;
   border-color: #e4dfd2;

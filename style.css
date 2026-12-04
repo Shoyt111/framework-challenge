@@ -1,0 +1,38 @@
+:root {
+  --trail-green: #004B23;
+  --trail-sand: #f3f0e6;
+  --trail-paper: #fffefa;
+  --trail-rust: #CA6702;
+  --trail-ink: #212529;
+}
+
+body {
+  background: var(--trail-sand);
+  color: var(--trail-ink);
+  font-family: system-ui, sans-serif;
+}
+
+header.container {
+  border-bottom: 3px solid var(--trail-rust);
+  margin-bottom: 1.5rem;
+}
+
+header h1,
+main h2,
+.card-title {
+  color: var(--trail-green);
+  font-weight: 700;
+}
+
+.card {
+  height: 100%;
+  border: 1px solid #e4dfd2;
+  border-radius: 1rem;
+  background: var(--trail-paper);
+  box-shadow: 0 0.25rem 0.8rem rgb(37 44 39 / 7%);
+}
+
+.list-group-item {
+  background: transparent;
+  border-color: #e4dfd2;
+}
